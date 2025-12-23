@@ -6,7 +6,7 @@ This project focuses on Data Engineering and Recovery. I was tasked with analyzi
 
 Instead of deleting the corrupted rows, I built a Python pipeline to mathematically recover the lost data, preserving valuable revenue insights for the business.
 
-View the Interactive Dashboard: [Add link to your image or PDF here]
+View the Interactive Dashboard: dashboard_screenshot.png
 
 📉 The Challenge
 
@@ -61,5 +61,6 @@ Techniques: Data Imputation, Type Casting, Outlier Detection
 Clone this repo.
 
 Install requirements: pip install pandas numpy
+
 
 Run the script: python cafe_data_cleaning.py
